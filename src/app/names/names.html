@@ -1,0 +1,11 @@
+<p>names works!</p>
+<input [(ngModel)]="newName" placeholder="Enter name">
+
+<button (click)="addName()">Add Name</button>
+
+<p
+  *ngFor="let name of MyName; let i = index"
+  [style.backgroundColor]="i % 2 === 0 ? 'red' : 'green'"
+>
+  {{name}}
+</p>
